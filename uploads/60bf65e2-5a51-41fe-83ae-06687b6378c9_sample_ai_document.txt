@@ -1,0 +1,19 @@
+This is a sample document about Artificial Intelligence and Machine Learning.
+
+Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems. 
+Specific applications of AI include expert systems, natural language processing, speech recognition, and machine vision.
+
+Machine Learning is a subset of AI that enables systems to learn and improve from experience without being explicitly programmed. 
+It focuses on the development of computer programs that can access data and use it to learn for themselves.
+
+Deep Learning is a subset of machine learning that uses neural networks with many layers (deep neural networks). 
+These networks attempt to simulate the behavior of the human brain.
+
+Key applications include:
+1. Image and speech recognition
+2. Natural language processing
+3. Recommendation systems
+4. Autonomous vehicles
+5. Healthcare diagnostics
+
+The future of AI holds great promise for transforming industries and improving human lives.
